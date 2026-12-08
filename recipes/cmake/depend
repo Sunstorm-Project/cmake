@@ -1,0 +1,5 @@
+P SSTlsolc  POSIX compatibility library
+P SSTncurs  Terminal handling library
+P SSTossl   OpenSSL cryptography toolkit
+P SSTcurl   Command line URL transfer tool
+P SSTzlib   Data compression library
